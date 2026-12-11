@@ -28,7 +28,33 @@ document.addEventListener('keydown', (event) => {
   }
 });
 
-const filterGroup = document.querySelector('.filters');
+const menuSwitch = document.querySelector('.menu-switch');
+const menuButtons = Array.from(menuSwitch.querySelectorAll('button'));
+
+function showMenu(panelId) {
+  menuButtons.forEach((button) => {
+    const id = button.getAttribute('aria-controls');
+    button.setAttribute('aria-pressed', String(id === panelId));
+    document.getElementById(id).hidden = id !== panelId;
+  });
+}
+
+function showLinkedMenu() {
+  const target = document.getElementById(window.location.hash.slice(1));
+  const panel = target?.closest('.menu-panel');
+  if (panel) showMenu(panel.id);
+}
+
+showMenu('food-menu');
+showLinkedMenu();
+menuSwitch.hidden = false;
+menuSwitch.addEventListener('click', (event) => {
+  const button = event.target.closest('button');
+  if (button) showMenu(button.getAttribute('aria-controls'));
+});
+window.addEventListener('hashchange', showLinkedMenu);
+
+const filterGroup = document.querySelector('#food-menu .filters');
 const filterButtons = Array.from(filterGroup.querySelectorAll('button'));
 const menuItems = Array.from(document.querySelectorAll('[data-category]'));
 filterGroup.hidden = false;

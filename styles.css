@@ -179,3 +179,22 @@ dialog p { margin: .75rem 0 1.2rem; }
   html { scroll-behavior: auto; }
   [data-reveal] { opacity: 1; transform: none; transition: none; }
 }
+
+.menu-switch { margin-bottom: 1.5rem; }
+.menu-switch button { min-width: 7.5rem; min-height: 48px; }
+.menu-panel + .menu-panel { margin-top: 2.6rem; }
+.menu-panel[hidden] + .menu-panel { margin-top: 0; }
+.menu-panel-title { margin: 0 0 .8rem; font: 700 clamp(1.35rem, 2.4vw, 1.9rem)/1.4 var(--serif); }
+.drink-intro { display: grid; grid-template-columns: 1fr 1.15fr; gap: 1.5rem; align-items: center; margin-bottom: 1.8rem; }
+.drink-photo { width: 100%; height: auto; aspect-ratio: 1.7; object-fit: cover; border: 1px solid var(--line); }
+.drink-categories { display: flex; flex-wrap: wrap; gap: .45rem; }
+.drink-categories a { display: inline-flex; min-height: 44px; align-items: center; border: 1px solid #9b7753; padding: .35rem .65rem; font-size: .8rem; }
+.drink-categories a:hover { border-color: var(--cream); color: var(--gold); }
+.drink-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 2rem; }
+.drink-groups h4 { margin: 0; padding: 0 0 .4rem; border-bottom: 1px solid #9b7753; color: var(--gold); font: 700 1.12rem/1.5 var(--serif); }
+.drink-groups .menu-list { grid-template-columns: 1fr; }
+
+@media (max-width: 760px) {
+  .drink-intro, .drink-groups { grid-template-columns: 1fr; }
+  .drink-intro { gap: .85rem; }
+}

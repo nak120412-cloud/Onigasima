@@ -63,44 +63,123 @@
       <div class="wrap">
         <div class="section-heading" data-reveal>
           <div><p class="label" lang="en">FOOD &amp; DRINK</p><h2 id="menu-title">お品書き</h2></div>
-          <p>炭火で焼き上げる名物料理から、<br>〆の一品まで。</p>
+          <p>炭火で焼き上げる名物料理と、<br>一杯目から楽しめるドリンク。</p>
         </div>
-        <div class="featured" aria-label="おすすめ料理">
-          <article class="dish" data-reveal>
-            <img src="./assets/skewers.webp" alt="炭火で焼いた焼き鳥串の盛り合わせ" width="480" height="480" loading="lazy">
-            <div><p class="label">鬼ヶ島名物</p><h3>炭火焼き盛り合わせ</h3><p class="dish-price">1,680円</p></div>
-          </article>
-          <article class="dish" data-reveal>
-            <img src="./assets/karaage.webp" alt="レモンを添えた揚げたての唐揚げ" width="480" height="480" loading="lazy">
-            <div><p class="label">揚げ物</p><h3>豪快！鬼の唐揚げ</h3><p class="dish-price">880円</p></div>
-          </article>
-          <article class="dish" data-reveal>
-            <img src="./assets/sashimi.webp" alt="マグロやサーモンなど色鮮やかな刺身の盛り合わせ" width="480" height="480" loading="lazy">
-            <div><p class="label">刺身</p><h3>厳選お刺身五点盛り</h3><p class="dish-price">1,980円</p></div>
-          </article>
+        <div class="menu-switch filters" role="group" aria-label="お品書きの切り替え" hidden>
+          <button type="button" aria-controls="food-menu" aria-pressed="true">料理</button>
+          <button type="button" aria-controls="drink-menu" aria-pressed="false">ドリンク</button>
         </div>
-        <div class="menu-directory" data-reveal>
-          <p class="menu-note">価格はすべて税込です。</p>
-          <div class="filters" role="group" aria-label="メニューのカテゴリー" hidden>
-            <button type="button" data-filter="all" aria-pressed="true">すべて</button>
-            <button type="button" data-filter="food" aria-pressed="false">料理</button>
-            <button type="button" data-filter="finish" aria-pressed="false">〆・甘味</button>
-            <button type="button" data-filter="drink" aria-pressed="false">飲み物</button>
+        <section class="menu-panel" id="food-menu" aria-labelledby="food-menu-title">
+          <h3 class="menu-panel-title" id="food-menu-title">料理</h3>
+          <div class="featured" aria-label="おすすめ料理">
+            <article class="dish" data-reveal>
+              <img src="./assets/skewers.webp" alt="炭火で焼いた焼き鳥串の盛り合わせ" width="480" height="480" loading="lazy">
+              <div><p class="label">鬼ヶ島名物</p><h3>炭火焼き盛り合わせ</h3><p class="dish-price">1,680円</p></div>
+            </article>
+            <article class="dish" data-reveal>
+              <img src="./assets/karaage.webp" alt="レモンを添えた揚げたての唐揚げ" width="480" height="480" loading="lazy">
+              <div><p class="label">揚げ物</p><h3>豪快！鬼の唐揚げ</h3><p class="dish-price">880円</p></div>
+            </article>
+            <article class="dish" data-reveal>
+              <img src="./assets/sashimi.webp" alt="マグロやサーモンなど色鮮やかな刺身の盛り合わせ" width="480" height="480" loading="lazy">
+              <div><p class="label">刺身</p><h3>厳選お刺身五点盛り</h3><p class="dish-price">1,980円</p></div>
+            </article>
           </div>
-          <p class="sr-only" id="filter-status" role="status"></p>
-          <dl class="menu-list">
-            <div data-category="food"><dt>鬼ヶ島名物 炭火焼き盛り合わせ</dt><dd>1,680円</dd></div>
-            <div data-category="food"><dt>豪快！鬼の唐揚げ</dt><dd>880円</dd></div>
-            <div data-category="food"><dt>厳選お刺身五点盛り</dt><dd>1,980円</dd></div>
-            <div data-category="food"><dt>特製牛すじ煮込み</dt><dd>780円</dd></div>
-            <div data-category="food"><dt>ふわふわ出汁巻き玉子</dt><dd>680円</dd></div>
-            <div data-category="food"><dt>炙りしめ鯖</dt><dd>980円</dd></div>
-            <div data-category="finish"><dt>焼きおにぎり</dt><dd>480円</dd></div>
-            <div data-category="finish"><dt>黒蜜きなこアイス</dt><dd>480円</dd></div>
-            <div data-category="drink"><dt>ウーロン茶</dt><dd>380円</dd></div>
-            <div data-category="drink"><dt>自家製ジンジャーエール</dt><dd>480円</dd></div>
-          </dl>
-        </div>
+          <div class="menu-directory" data-reveal>
+            <p class="menu-note">価格はすべて税込です。</p>
+            <div class="filters" role="group" aria-label="料理のカテゴリー" hidden>
+              <button type="button" data-filter="all" aria-pressed="true">すべて</button>
+              <button type="button" data-filter="food" aria-pressed="false">料理</button>
+              <button type="button" data-filter="finish" aria-pressed="false">〆・甘味</button>
+            </div>
+            <p class="sr-only" id="filter-status" role="status"></p>
+            <dl class="menu-list">
+              <div data-category="food"><dt>鬼ヶ島名物 炭火焼き盛り合わせ</dt><dd>1,680円</dd></div>
+              <div data-category="food"><dt>豪快！鬼の唐揚げ</dt><dd>880円</dd></div>
+              <div data-category="food"><dt>厳選お刺身五点盛り</dt><dd>1,980円</dd></div>
+              <div data-category="food"><dt>特製牛すじ煮込み</dt><dd>780円</dd></div>
+              <div data-category="food"><dt>ふわふわ出汁巻き玉子</dt><dd>680円</dd></div>
+              <div data-category="food"><dt>炙りしめ鯖</dt><dd>980円</dd></div>
+              <div data-category="finish"><dt>焼きおにぎり</dt><dd>480円</dd></div>
+              <div data-category="finish"><dt>黒蜜きなこアイス</dt><dd>480円</dd></div>
+            </dl>
+          </div>
+        </section>
+        <section class="menu-panel" id="drink-menu" aria-labelledby="drink-menu-title">
+          <div class="drink-intro">
+            <div>
+              <h3 class="menu-panel-title" id="drink-menu-title">ドリンク</h3>
+              <p class="menu-note">価格はすべて税込です。架空店舗のサンプル価格です。</p>
+              <nav class="drink-categories" aria-label="ドリンクのカテゴリー">
+                <a href="#drinks-beer">ビール</a>
+                <a href="#drinks-highball">ハイボール</a>
+                <a href="#drinks-sour">サワー</a>
+                <a href="#drinks-sake">日本酒</a>
+                <a href="#drinks-shochu">焼酎</a>
+                <a href="#drinks-plum">梅酒</a>
+                <a href="#drinks-soft">ソフトドリンク</a>
+              </nav>
+            </div>
+            <img class="drink-photo" src="./assets/drinks.webp" alt="木のカウンターに並ぶ生ビール、日本酒の徳利とおちょこ、ハイボール" width="1050" height="700" loading="lazy">
+          </div>
+          <div class="drink-groups">
+            <section id="drinks-beer" aria-labelledby="drinks-beer-title">
+              <h4 id="drinks-beer-title">ビール</h4>
+              <dl class="menu-list">
+                <div><dt>生ビール（中ジョッキ）</dt><dd>620円</dd></div>
+                <div><dt>瓶ビール（中瓶）</dt><dd>720円</dd></div>
+                <div><dt>ノンアルコールビール</dt><dd>490円</dd></div>
+              </dl>
+            </section>
+            <section id="drinks-highball" aria-labelledby="drinks-highball-title">
+              <h4 id="drinks-highball-title">ハイボール</h4>
+              <dl class="menu-list">
+                <div><dt>樽香ハイボール</dt><dd>480円</dd></div>
+                <div><dt>ジンジャーハイボール</dt><dd>550円</dd></div>
+                <div><dt>濃いめハイボール</dt><dd>580円</dd></div>
+              </dl>
+            </section>
+            <section id="drinks-sour" aria-labelledby="drinks-sour-title">
+              <h4 id="drinks-sour-title">サワー</h4>
+              <dl class="menu-list">
+                <div><dt>生搾りレモンサワー</dt><dd>570円</dd></div>
+                <div><dt>柚子サワー</dt><dd>520円</dd></div>
+                <div><dt>梅干しサワー</dt><dd>520円</dd></div>
+              </dl>
+            </section>
+            <section id="drinks-sake" aria-labelledby="drinks-sake-title">
+              <h4 id="drinks-sake-title">日本酒</h4>
+              <dl class="menu-list">
+                <div><dt>辛口純米（一合）</dt><dd>780円</dd></div>
+                <div><dt>純米吟醸（一合）</dt><dd>930円</dd></div>
+                <div><dt>本醸造 熱燗（一合）</dt><dd>690円</dd></div>
+              </dl>
+            </section>
+            <section id="drinks-shochu" aria-labelledby="drinks-shochu-title">
+              <h4 id="drinks-shochu-title">焼酎</h4>
+              <dl class="menu-list">
+                <div><dt>芋焼酎（グラス）</dt><dd>540円</dd></div>
+                <div><dt>麦焼酎（グラス）</dt><dd>520円</dd></div>
+                <div><dt>黒糖焼酎（グラス）</dt><dd>590円</dd></div>
+              </dl>
+            </section>
+            <section id="drinks-plum" aria-labelledby="drinks-plum-title">
+              <h4 id="drinks-plum-title">梅酒</h4>
+              <dl class="menu-list">
+                <div><dt>すっきり梅酒</dt><dd>530円</dd></div>
+                <div><dt>にごり梅酒</dt><dd>590円</dd></div>
+              </dl>
+            </section>
+            <section id="drinks-soft" aria-labelledby="drinks-soft-title">
+              <h4 id="drinks-soft-title">ソフトドリンク</h4>
+              <dl class="menu-list">
+                <div><dt>ウーロン茶</dt><dd>380円</dd></div>
+                <div><dt>自家製ジンジャーエール</dt><dd>480円</dd></div>
+                <div><dt>りんごジュース</dt><dd>420円</dd></div>
+              </dl>
+            </section>
+          </div>
+        </section>
       </div>
     </section>
 
