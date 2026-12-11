@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="仕事終わり、鬼も笑う夜。新橋周辺を舞台に、炭火焼きと旨い飯を楽しむ和風居酒屋「鬼ヶ島」の架空店舗サイトです。">
+  <meta name="theme-color" content="#201612">
+  <title>居酒屋 鬼ヶ島｜仕事終わり、鬼も笑う夜。｜新橋・架空店舗</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="居酒屋 鬼ヶ島 トップ">
+        <img src="./assets/logo.svg" alt="" width="220" height="68">
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden><span aria-hidden="true"></span>メニュー</button>
+      <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+        <a href="#about">鬼ヶ島について</a>
+        <a href="#menu">お品書き</a>
+        <a href="#interior">店内紹介</a>
+        <a href="#access">店舗情報</a>
+        <a class="nav-book" href="#reservation">電話予約 <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="./assets/hero.webp" alt="赤い提灯が灯る木造の居酒屋。奥へ続く木のカウンターと暖簾" width="1500" height="1000" fetchpriority="high">
+      <div class="wrap hero-content">
+        <p class="label hero-location">新橋 <span></span> 炭火と旨い飯</p>
+        <h1 id="hero-title">仕事終わり、<br><em>鬼も笑う夜。</em></h1>
+        <p class="hero-lead">今日も一日、お疲れさま。<br>うまい飯と、笑い声が響く場所。</p>
+        <div class="hero-actions">
+          <a class="button button-red" href="#menu">お品書き <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="#access">店舗情報 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-foot"><div class="wrap"><span>17:00 — 翌 2:00</span><a href="#about" aria-label="鬼ヶ島についてへスクロール">SCROLL <span aria-hidden="true">↓</span></a></div></div>
+    </section>
+
+    <section class="section paper" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div data-reveal>
+          <p class="label">鬼ヶ島について</p>
+          <h2 id="about-title">新橋の夜に、<br>赤い提灯が灯る。</h2>
+          <p class="section-copy">新橋の街に灯る、赤い提灯。暖簾をくぐれば、香ばしい炭火の香りと、にぎやかな笑い声。鬼ヶ島は、一日の疲れを忘れ、気の合う仲間と肩の力を抜いて過ごせる場所。豪快な料理と心を込めたおもてなしで、皆さまをお迎えします。</p>
+        </div>
+        <figure class="about-photo framed" data-reveal>
+          <img src="./assets/room.webp" alt="赤い提灯が灯る、木製テーブルの並んだ居酒屋" width="480" height="480" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <div class="section-heading" data-reveal>
+          <div><p class="label" lang="en">FOOD &amp; DRINK</p><h2 id="menu-title">お品書き</h2></div>
+          <p>炭火で焼き上げる名物料理から、<br>〆の一品まで。</p>
+        </div>
+        <div class="featured" aria-label="おすすめ料理">
+          <article class="dish" data-reveal>
+            <img src="./assets/skewers.webp" alt="炭火で焼いた焼き鳥串の盛り合わせ" width="480" height="480" loading="lazy">
+            <div><p class="label">鬼ヶ島名物</p><h3>炭火焼き盛り合わせ</h3><p class="dish-price">1,680円</p></div>
+          </article>
+          <article class="dish" data-reveal>
+            <img src="./assets/karaage.webp" alt="レモンを添えた揚げたての唐揚げ" width="480" height="480" loading="lazy">
+            <div><p class="label">揚げ物</p><h3>豪快！鬼の唐揚げ</h3><p class="dish-price">880円</p></div>
+          </article>
+          <article class="dish" data-reveal>
+            <img src="./assets/sashimi.webp" alt="マグロやサーモンなど色鮮やかな刺身の盛り合わせ" width="480" height="480" loading="lazy">
+            <div><p class="label">刺身</p><h3>厳選お刺身五点盛り</h3><p class="dish-price">1,980円</p></div>
+          </article>
+        </div>
+        <div class="menu-directory" data-reveal>
+          <p class="menu-note">価格はすべて税込です。</p>
+          <div class="filters" role="group" aria-label="メニューのカテゴリー" hidden>
+            <button type="button" data-filter="all" aria-pressed="true">すべて</button>
+            <button type="button" data-filter="food" aria-pressed="false">料理</button>
+            <button type="button" data-filter="finish" aria-pressed="false">〆・甘味</button>
+            <button type="button" data-filter="drink" aria-pressed="false">飲み物</button>
+          </div>
+          <p class="sr-only" id="filter-status" role="status"></p>
+          <dl class="menu-list">
+            <div data-category="food"><dt>鬼ヶ島名物 炭火焼き盛り合わせ</dt><dd>1,680円</dd></div>
+            <div data-category="food"><dt>豪快！鬼の唐揚げ</dt><dd>880円</dd></div>
+            <div data-category="food"><dt>厳選お刺身五点盛り</dt><dd>1,980円</dd></div>
+            <div data-category="food"><dt>特製牛すじ煮込み</dt><dd>780円</dd></div>
+            <div data-category="food"><dt>ふわふわ出汁巻き玉子</dt><dd>680円</dd></div>
+            <div data-category="food"><dt>炙りしめ鯖</dt><dd>980円</dd></div>
+            <div data-category="finish"><dt>焼きおにぎり</dt><dd>480円</dd></div>
+            <div data-category="finish"><dt>黒蜜きなこアイス</dt><dd>480円</dd></div>
+            <div data-category="drink"><dt>ウーロン茶</dt><dd>380円</dd></div>
+            <div data-category="drink"><dt>自家製ジンジャーエール</dt><dd>480円</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section paper" id="interior" aria-labelledby="interior-title">
+      <div class="wrap">
+        <div class="section-heading" data-reveal>
+          <div><p class="label" lang="en">THE INTERIOR</p><h2 id="interior-title">店内紹介</h2></div>
+          <p>赤い提灯と木のぬくもり。<br>一人の晩酌から、仲間との一席まで。</p>
+        </div>
+        <div class="gallery">
+          <figure data-reveal><img src="./assets/room.webp" alt="赤い提灯の下に並ぶグループ向けの木製テーブル席" width="480" height="480" loading="lazy"><figcaption>テーブル席</figcaption></figure>
+          <figure data-reveal><img src="./assets/counter.webp" alt="酒瓶の並ぶ棚に面した、温かな照明の木製カウンター席" width="480" height="480" loading="lazy"><figcaption>カウンター席</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section access-section" id="access" aria-labelledby="access-title">
+      <div class="wrap access-grid">
+        <div data-reveal>
+          <p class="label" lang="en">LOCATION &amp; HOURS</p>
+          <h2 id="access-title">店舗情報・アクセス</h2>
+          <dl class="facts">
+            <dt>店舗名</dt><dd>居酒屋 鬼ヶ島</dd>
+            <dt>所在地</dt><dd>東京都港区・新橋周辺（架空設定）</dd>
+            <dt>営業時間</dt><dd>17:00〜翌2:00</dd>
+            <dt>定休日</dt><dd>火曜日・木曜日</dd>
+            <dt>平均予算</dt><dd>4,000〜6,000円</dd>
+            <dt>席数</dt><dd>48席</dd>
+          </dl>
+        </div>
+        <figure class="map" data-reveal>
+          <details class="map-panel">
+            <summary><span><span class="label">東京都港区</span><strong>新橋周辺の参考地図</strong><span>Google マップを表示</span></span></summary>
+            <iframe src="https://maps.google.com/maps?q=35.6657,139.7547&amp;z=15&amp;output=embed" title="東京都港区の新橋周辺を示す Google マップ。架空店舗の場所は表示していません。" width="600" height="350" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </details>
+          <figcaption>新橋周辺の参考地図です。店舗の所在地を示すものではありません。 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E6%A9%8B%E5%91%A8%E8%BE%BA" target="_blank" rel="noopener noreferrer">Google マップで見る ↗</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="reservation" id="reservation" aria-labelledby="reservation-title">
+      <div class="wrap reservation-inner">
+        <div><p class="label" lang="en">RESERVATION</p><h2 id="reservation-title">ご予約・お問い合わせ</h2><p>架空店舗の制作サンプルです。予約・お問い合わせは受け付けていません。</p></div>
+        <div class="reservation-actions">
+          <a class="button button-cream" href="#reservation-demo" data-demo="reservation">電話予約 <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="#reservation-demo" data-demo="contact">電話で問い合わせ <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <p class="wrap demo-note" id="reservation-demo" tabindex="-1">電話ボタンはデモです。実際の電話は発信されません。</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-main">
+        <div>
+          <a class="brand" href="#top" aria-label="居酒屋 鬼ヶ島 トップ"><img src="./assets/logo.svg" alt="" width="220" height="68"></a>
+          <p>営業時間 17:00〜翌2:00<br>定休日 火曜日・木曜日</p>
+        </div>
+        <div class="footer-links">
+          <a href="#instagram-demo" data-demo="instagram">
+            <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".7" fill="currentColor"/></svg>
+            Instagram <small>（デモ）</small>
+          </a>
+          <a href="#top">ページ先頭へ <span aria-hidden="true">↑</span></a>
+        </div>
+      </div>
+      <p class="demo-note" id="instagram-demo" tabindex="-1">Instagram はデモです。公式アカウントはありません。</p>
+      <p class="disclaimer">居酒屋 鬼ヶ島は架空の店舗です。このサイトは Web 制作のポートフォリオ用サンプルです。</p>
+    </div>
+  </footer>
+
+  <dialog id="demo-dialog" aria-labelledby="demo-title" aria-describedby="demo-message">
+    <form method="dialog">
+      <h2 id="demo-title"></h2>
+      <p id="demo-message"></p>
+      <button class="button button-red" autofocus>閉じる</button>
+    </form>
+  </dialog>
+</body>
+</html>
